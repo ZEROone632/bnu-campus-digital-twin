@@ -4,8 +4,8 @@
 
 ## 最新体验
 
-- [步行路线](https://zeroone632.github.io/bnu-campus-digital-twin/?v=fcb1276#/map) 在地图下方点「路线」，搜索或点选起终点。蓝线表示选中的路线，虚线为备选，最多三条。示意路网的距离、步行时间和入口均为估算，请以现场通行情况为准。
-- [教务 PDF 导入](https://zeroone632.github.io/bnu-campus-digital-twin/?v=fcb1276#/schedule) 选择从教务系统导出的文字型 PDF，在本机核对第一周周一和教学安排。原文件不会上传。使用 PDF.js，见 [Apache 2.0 许可证](pdfjs-LICENSE.txt)。
+- [课表与教室定位](https://zeroone632.github.io/bnu-campus-digital-twin/#/schedule) 导入教务系统的文字型 PDF，在日历上点选开课第一周的任意一天，核对日期后导入。点击已匹配的教室号即可从校园地图进入对应楼层。文件仅在本机解析。使用 PDF.js，见 [Apache 2.0 许可证](pdfjs-LICENSE.txt)。
+- [步行路线](https://zeroone632.github.io/bnu-campus-digital-twin/#/map) 在地图下方点「路线」，搜索或点选起终点。蓝线表示选中的路线，虚线为备选，最多三条。示意路网的距离、步行时间和入口均为估算，请以现场通行情况为准。
 
 - [空闲教室与校园地图](https://zeroone632.github.io/bnu-campus-digital-twin/#/map) 支持按日期与节次筛选，点房号进入对应楼层。绿色空闲，红色有课，橙色预留，灰色未知。以上为演示数据，蓝色表示同一时段的个人课程。
 - 教二、教四、教七、教八、教九共 22 层。室内根据疏散示意图转录，未实测尺寸。不可用于判断实际占用或应急疏散。
